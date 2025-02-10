@@ -1,5 +1,3 @@
-<h1 align="center">KiCad Template for CI/CD with KiBot</h1>
-
 <p align="center">
   <a href=https://www.kicad.org/>
     <img alt="Light" src="https://gitlab.com/uploads/-/system/group/avatar/6593371/kicadlogo.png" height=200>
